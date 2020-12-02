@@ -1,4 +1,6 @@
-This page explains how to externalize strings in MCreator so they can be translated using thranslation files.
+This page explains how to externalize strings in MCreator so they can be translated using translation files.
+
+Help translating here: https://github.com/MCreator/MCreator/issues/15
 
 ## Externalizing simple strings
 
@@ -16,7 +18,7 @@ and add entry to `./plugins/mcreator-localization/lang/texts.properties`
 
 `elementgui.fluid.isgas=Check if this fluid is gas`
 
-When adding new translation keys, try to follow existing naming scheme as much as possible.
+When adding new translation keys, try to follow the existing naming scheme as much as possible.
 
 ## Externalizing strings with variables
 
@@ -34,8 +36,8 @@ and add entry to `./plugins/mcreator-localization/lang/texts.properties`
 
 `datalists.nodescription=No description for entry {0} found`
 
-When adding new translation keys, try to follow existing naming scheme as much as possible.
+When adding new translation keys, try to follow the existing naming scheme as much as possible.
 
 ## texts.properties syntax
 
-texts.properties file is standard Java translation file. Check existing entries for format example.
+texts.properties file is a standard Java translation file. Check existing entries for format example.
