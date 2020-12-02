@@ -39,11 +39,3 @@ When adding new translation keys, try to follow existing naming scheme as much a
 ## texts.properties syntax
 
 texts.properties file is standard Java translation file. Check existing entries for format example.
-
-## Adding new language
-
-To add new language, add new file to `./plugins/mcreator-localization/lang/` with name such as
-`texts_de_DE.properties` for German translation.
-
-Do not copy existing texts from English, but add each one separately, to avoid having Enlglish translation
-entries in different language file.
