@@ -7,8 +7,8 @@
     - `<MCreator workspace root>\jdk\jdk11_linux_64` - For 64-bit Linux
 5. Set project SDK to `mcreator_sdk` (from Project Structure -> Project SDK)
 6. Go to File -> Settings -> Build, Execution, Deployment -> Build Tools -> Gradle -> Gradle projects -> MCreator
-    6.1. Set _Build and run using_ and _Run tests using_ to _Intellij IDEA_
-	6.2. Set _Gradle JVM_ to _Project SDK_
+    - 6.1. Set _Build and run using_ and _Run tests using_ to _Intellij IDEA_
+    - 6.2. Set _Gradle JVM_ to _Project SDK_
 7. Wait for the IDEA to index the SDK
 8. Click Build -> Build project
 
