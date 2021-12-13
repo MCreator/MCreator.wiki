@@ -12,7 +12,7 @@ Change
 
 to
 
-`private final JCheckBox isGas = new JCheckBox(L10N.t("elementgui.fluid.isgas"));`
+`private final JCheckBox isGas = L10N.checkbox("elementgui.fluid.isgas");`
 
 and add entry to `./plugins/mcreator-localization/lang/texts.properties`
 
